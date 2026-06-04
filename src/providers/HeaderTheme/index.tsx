@@ -30,4 +30,4 @@ export const HeaderThemeProvider = ({ children }: { children: React.ReactNode })
   return <HeaderThemeContext value={{ headerTheme, setHeaderTheme }}>{children}</HeaderThemeContext>
 }
 
-export const useHeaderTheme = (): ContextType => use(HeaderThemeContext)
+const useHeaderTheme = (): ContextType => use(HeaderThemeContext)

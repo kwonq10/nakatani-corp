@@ -49,4 +49,4 @@ const Button: React.FC<ButtonProps> = ({ asChild = false, className, size, varia
   )
 }
 
-export { Button, buttonVariants }
+export { Button }
